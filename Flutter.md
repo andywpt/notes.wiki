@@ -1,5 +1,3 @@
-## Contents
-
 ## 設定 Java 版本
 > [!WARNING]
 > 若因為Java 版本不相容所導致build error，其 error message 通常也不會提示是因為Java版本的問題 💀
