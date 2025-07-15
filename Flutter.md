@@ -30,12 +30,12 @@
   ```
   export PATH="$HOME/.jenv/bin:$PATH"
   eval "$(jenv init -)"
-  jenv enable-plugin export   // 同時更新 $JAVA_HOME
   ```
   指令
   ```
   # Debug
   jenv doctor
+  jenv enable-plugin export   // 同時更新 $JAVA_HOME
 
   # 同時更新 $JAVA_HOME
   jenv enable-plugin export
