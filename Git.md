@@ -1,3 +1,4 @@
+## git restore
 ```
 翻譯: 把 <哪些區域> 的 <哪些檔案> 還原到 <哪個版本> 
 git restore <location> <file> <source> (參數位置可調換)
