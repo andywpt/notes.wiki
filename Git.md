@@ -28,7 +28,7 @@ git restore -S <file>
 等同 git reset <file>
 (可假想成 undo `git add <file>`)
   
-# 把工作區的檔案還原成暫存區的樣子 (undo unstaged changes，還原未暫存的更動)
+# 把工作區的檔案還原成暫存區的樣子 (discard unstaged changes，還原未暫存的更動)
 git restore <file> 
 等同 git checkout <file>
 
